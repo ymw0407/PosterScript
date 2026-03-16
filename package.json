@@ -1,0 +1,19 @@
+{
+  "name": "posterscript",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open plain-text format for AI-generated posters",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm -F playground dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "test:parser": "pnpm -F @posterscript/parser test",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0",
+    "@types/node": "^20.0.0"
+  }
+}

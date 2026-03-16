@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.turbo/
+*.tgz
+.DS_Store
+.env
+
+# Claude Code — keep these in git
+# CLAUDE.md
+# AGENTS.md
+# .claude/rules/
+
+# Claude Code — local only (do NOT commit)
+.claude/settings.local.json
+.claude/memory/

@@ -1,0 +1,93 @@
+// 콘서트 포스터 예시
+@canvas
+  size: 800x1100
+
+@bg
+  color: #070010
+
+@image
+  id: hero
+  src: https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80
+  x: 0  y: 0
+  w: 100%  h: 62%
+  fit: cover
+  opacity: 0.75
+
+@shape
+  id: gradient-fade
+  x: 0  y: 44%
+  w: 100%  h: 56%
+  fill: linear-gradient(to bottom, transparent, #070010 55%)
+
+@shape
+  id: accent-bar
+  x: 40  y: 688
+  w: 56  h: 4
+  fill: #a855f7
+  radius: 2
+
+@text
+  id: artist-name
+  @editable
+  content: NOVA ECLIPSE
+  x: 40  y: 704
+  font: Bebas Neue
+  size: 88
+  color: #ffffff
+  tracking: 3
+  uppercase: true
+
+@text
+  id: tour-label
+  @editable
+  content: WORLD TOUR 2025
+  x: 40  y: 810
+  font: Noto Sans KR
+  size: 13
+  color: #a855f7
+  weight: 600
+  tracking: 6
+  uppercase: true
+
+@text
+  id: date
+  @editable
+  content: 9월 20일 토요일
+  x: 40  y: 848
+  font: Noto Sans KR
+  size: 18
+  color: rgba(255,255,255,0.85)
+  weight: 300
+
+@text
+  id: venue
+  @editable
+  content: 올림픽공원 체조경기장 · 서울
+  x: 40  y: 878
+  font: Noto Sans KR
+  size: 14
+  color: rgba(255,255,255,0.45)
+
+@text
+  id: cta
+  @editable
+  content: 티켓 예매하기
+  x: 40  y: 1020
+  w: 180  h: 50
+  font: Noto Sans KR
+  size: 15
+  weight: 700
+  color: #ffffff
+  align: center
+  valign: middle
+  bg: #a855f7
+  radius: 6
+
+@text
+  id: website
+  @editable
+  content: www.novaeclipse.kr
+  x: 40  y: 1070
+  font: Noto Sans KR
+  size: 12
+  color: rgba(255,255,255,0.25)

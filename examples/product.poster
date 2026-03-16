@@ -1,0 +1,83 @@
+// 제품 포스터 예시
+@canvas
+  size: 800x1000
+
+@bg
+  color: #f5f0e8
+
+@image
+  id: product
+  src: https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80
+  x: 50%  y: 60
+  w: 380  h: 380
+  fit: contain
+  transform: translateX(-50%)
+
+@shape
+  id: divider
+  x: 40  y: 480
+  w: 720  h: 1
+  fill: #d4cfc4
+
+@text
+  id: brand
+  content: MERIDIAN
+  x: 40  y: 502
+  font: DM Mono
+  size: 11
+  color: #999
+  tracking: 5
+  uppercase: true
+
+@text
+  id: product-name
+  @editable
+  content: 클래식 워치 No.3
+  x: 40  y: 526
+  w: 500
+  font: Playfair Display
+  size: 48
+  color: #1a1a1a
+  line-height: 1.15
+
+@text
+  id: price
+  @editable
+  content: ₩ 298,000
+  x: 40  y: 606
+  font: DM Mono
+  size: 22
+  color: #1a1a1a
+  weight: 500
+
+@shape
+  id: divider2
+  x: 40  y: 648
+  w: 48  h: 2
+  fill: #1a1a1a
+
+@text
+  id: description
+  @editable
+  content: 스위스 무브먼트 · 사파이어 크리스탈 · 방수 50m
+  x: 40  y: 670
+  w: 600
+  font: Noto Sans KR
+  size: 13
+  color: #888
+  line-height: 1.8
+
+@text
+  id: cta
+  @editable
+  content: 구매하기
+  x: 40  y: 900
+  w: 160  h: 48
+  font: Noto Sans KR
+  size: 14
+  weight: 600
+  color: #ffffff
+  align: center
+  valign: middle
+  bg: #1a1a1a
+  radius: 4

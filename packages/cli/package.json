@@ -1,0 +1,23 @@
+{
+  "name": "@posterscript/cli",
+  "version": "0.1.0",
+  "description": "PosterScript CLI",
+  "bin": {
+    "posterscript": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs --minify",
+    "dev": "tsup src/index.ts --format cjs --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@posterscript/parser": "workspace:*",
+    "commander": "^12.0.0",
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

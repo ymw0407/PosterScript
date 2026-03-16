@@ -1,0 +1,75 @@
+// 미니멀 에디토리얼 포스터 예시
+@canvas
+  size: 800x1000
+
+@bg
+  color: #ffffff
+
+@shape
+  id: top-rule
+  x: 40  y: 40
+  w: 720  h: 2
+  fill: #000000
+
+@text
+  id: issue
+  content: VOL. 12 — 2025 AUTUMN
+  x: 40  y: 58
+  font: DM Mono
+  size: 10
+  color: #999
+  tracking: 3
+  uppercase: true
+
+@image
+  id: photo
+  src: https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80
+  x: 40  y: 90
+  w: 420  h: 520
+  fit: cover
+
+@shape
+  id: color-block
+  x: 440  y: 330
+  w: 320  h: 280
+  fill: #d4f041
+
+@text
+  id: headline
+  @editable
+  content: 고요함이\n머무는 곳
+  x: 40  y: 650
+  w: 600
+  font: Noto Serif KR
+  size: 64
+  color: #000000
+  line-height: 1.1
+  weight: 700
+
+@text
+  id: body
+  @editable
+  content: 자연 속에서 발견하는 새로운 시선과\n오래된 침묵에 대하여.
+  x: 40  y: 800
+  w: 560
+  font: Noto Sans KR
+  size: 15
+  color: #555
+  line-height: 1.8
+
+@shape
+  id: bottom-rule
+  x: 40  y: 940
+  w: 720  h: 2
+  fill: #000000
+
+@text
+  id: footer
+  @editable
+  content: QUIET PLACES MAGAZINE
+  x: 40  y: 958
+  font: DM Mono
+  size: 10
+  color: #999
+  tracking: 3
+  uppercase: true
